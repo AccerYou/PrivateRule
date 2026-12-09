@@ -1,0 +1,218 @@
+{
+  "license_url": "https://raw.githubusercontent.com/SukkaW/Surge/master/LICENSE",
+  "mirrors": [
+    {
+      "id": "AI-Extra",
+      "path": "ai.conf",
+      "policy": "🧲 海外AI",
+      "min": 20,
+      "max": 500,
+      "exclude": [
+        "api.github.com",
+        "gateway.ai.cloudflare.com"
+      ],
+      "enabled": true,
+      "anchor": "01-AI",
+      "url": "https://ruleset.skk.moe/List/non_ip/ai.conf",
+      "output": "Rules/V2/AI-Extra.list"
+    },
+    {
+      "id": "GitLab",
+      "path": "gitlab.conf",
+      "policy": "🛫 TAGSS",
+      "min": 1,
+      "max": 100,
+      "exclude": [],
+      "enabled": true,
+      "anchor": "17-Telegram",
+      "url": "https://ruleset.skk.moe/List/non_ip/gitlab.conf",
+      "output": "Rules/V2/GitLab.list"
+    },
+    {
+      "id": "Media-Extra",
+      "path": "stream.conf",
+      "policy": "🌍 国外媒体",
+      "min": 100,
+      "max": 1500,
+      "exclude": [
+        "ibytedtos.com",
+        "ipstatp.com",
+        "isnssdk.com",
+        "tiktok.com",
+        "tiktokv.com",
+        "tiktokw.com",
+        "tiktok.us",
+        "tiktokv.us",
+        "musical.ly",
+        "muscdn.com"
+      ],
+      "enabled": false,
+      "anchor": "18-GlobalMedia",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream.conf",
+      "output": "Rules/V2/Media-Extra.list"
+    }
+  ],
+  "references": [
+    {
+      "id": "YouTube",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/YouTube.list",
+      "policy": "🌍 国外媒体",
+      "enabled": true,
+      "anchor": "17-Telegram"
+    },
+    {
+      "id": "Spotify",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Spotify.list",
+      "policy": "🌍 国外媒体",
+      "enabled": true,
+      "anchor": "17-Telegram"
+    },
+    {
+      "id": "Github",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Github.list",
+      "policy": "🛫 TAGSS",
+      "enabled": true,
+      "anchor": "18-GlobalMedia"
+    },
+    {
+      "id": "Twitter",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Twitter.list",
+      "policy": "🛫 TAGSS",
+      "enabled": true,
+      "anchor": "18-GlobalMedia"
+    },
+    {
+      "id": "Google",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Google.list",
+      "policy": "🛫 TAGSS",
+      "enabled": false,
+      "anchor": "18-GlobalMedia"
+    },
+    {
+      "id": "TikTok",
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/TikTok.list",
+      "policy": "🌍 国外媒体",
+      "enabled": false,
+      "anchor": "17-Telegram"
+    },
+    {
+      "id": "Loon-CN",
+      "url": "https://raw.githubusercontent.com/Loon0x00/LoonLiteRules/main/direct/cn.list",
+      "policy": "DIRECT",
+      "enabled": false,
+      "anchor": "22-Bypass"
+    }
+  ],
+  "baseline": [
+    {
+      "file": "Rules/01-AI.list",
+      "policy": "🧲 海外AI",
+      "tag": "01-AI"
+    },
+    {
+      "file": "Rules/02-AdBlock.list",
+      "policy": "🛑 广告过滤",
+      "tag": "02-AdBlock"
+    },
+    {
+      "file": "Rules/03-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "03-Bypass"
+    },
+    {
+      "file": "Rules/04-DisneyPlus.list",
+      "policy": "🎬 DisneyPlus",
+      "tag": "04-DisneyPlus"
+    },
+    {
+      "file": "Rules/05-Netflix.list",
+      "policy": "🎬 Netflix",
+      "tag": "05-Netflix"
+    },
+    {
+      "file": "Rules/06-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "06-Bypass"
+    },
+    {
+      "file": "Rules/07-Direct.list",
+      "policy": "DIRECT",
+      "tag": "07-Direct"
+    },
+    {
+      "file": "Rules/08-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "08-Bypass"
+    },
+    {
+      "file": "Rules/09-Direct.list",
+      "policy": "DIRECT",
+      "tag": "09-Direct"
+    },
+    {
+      "file": "Rules/10-Steam.list",
+      "policy": "💨 Steam商店",
+      "tag": "10-Steam"
+    },
+    {
+      "file": "Rules/11-Direct.list",
+      "policy": "DIRECT",
+      "tag": "11-Direct"
+    },
+    {
+      "file": "Rules/12-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "12-Bypass"
+    },
+    {
+      "file": "Rules/13-GoogleFCM.list",
+      "policy": "📢 谷歌FCM",
+      "tag": "13-GoogleFCM"
+    },
+    {
+      "file": "Rules/14-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "14-Bypass"
+    },
+    {
+      "file": "Rules/15-Microsoft.list",
+      "policy": "Ⓜ️ 微软服务",
+      "tag": "15-Microsoft"
+    },
+    {
+      "file": "Rules/16-Apple.list",
+      "policy": "🍎 苹果服务",
+      "tag": "16-Apple"
+    },
+    {
+      "file": "Rules/17-Telegram.list",
+      "policy": "📲 电报信息",
+      "tag": "17-Telegram"
+    },
+    {
+      "file": "Rules/18-GlobalMedia.list",
+      "policy": "🌍 国外媒体",
+      "tag": "18-GlobalMedia"
+    },
+    {
+      "file": "Rules/19-Global.list",
+      "policy": "🛫 TAGSS",
+      "tag": "19-Global"
+    },
+    {
+      "file": "Rules/20-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "20-Bypass"
+    },
+    {
+      "file": "Rules/21-Direct.list",
+      "policy": "DIRECT",
+      "tag": "21-Direct"
+    },
+    {
+      "file": "Rules/22-Bypass.list",
+      "policy": "🎯 绕过代理",
+      "tag": "22-Bypass"
+    }
+  ]
+}

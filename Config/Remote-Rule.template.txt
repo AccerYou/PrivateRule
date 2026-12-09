@@ -1,0 +1,35 @@
+[Remote Rule]
+# V2: keep original order; insert specialized sets before broad defaults.
+https://raw.githubusercontent.com/Badakonpro/AppleIntelligence-Rules/main/AppleIntelligence.list, policy=🇺🇸 美国节点, tag=AppleIntelligence.list, enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/01-AI.list,policy=🧲 海外AI,tag=01-AI,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/V2/AI-Extra.list,policy=🧲 海外AI,tag=V2-AI-Extra,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/02-AdBlock.list,policy=🛑 广告过滤,tag=02-AdBlock,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/03-Bypass.list,policy=🎯 绕过代理,tag=03-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/04-DisneyPlus.list,policy=🎬 DisneyPlus,tag=04-DisneyPlus,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/05-Netflix.list,policy=🎬 Netflix,tag=05-Netflix,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/06-Bypass.list,policy=🎯 绕过代理,tag=06-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/07-Direct.list,policy=DIRECT,tag=07-Direct,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/08-Bypass.list,policy=🎯 绕过代理,tag=08-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/09-Direct.list,policy=DIRECT,tag=09-Direct,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/10-Steam.list,policy=💨 Steam商店,tag=10-Steam,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/11-Direct.list,policy=DIRECT,tag=11-Direct,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/12-Bypass.list,policy=🎯 绕过代理,tag=12-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/13-GoogleFCM.list,policy=📢 谷歌FCM,tag=13-GoogleFCM,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/14-Bypass.list,policy=🎯 绕过代理,tag=14-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/15-Microsoft.list,policy=Ⓜ️ 微软服务,tag=15-Microsoft,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/16-Apple.list,policy=🍎 苹果服务,tag=16-Apple,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/17-Telegram.list,policy=📲 电报信息,tag=17-Telegram,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/V2/GitLab.list,policy=🛫 TAGSS,tag=V2-GitLab,enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/YouTube.list,policy=🌍 国外媒体,tag=V2-YouTube,enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Spotify.list,policy=🌍 国外媒体,tag=V2-Spotify,enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/TikTok.list,policy=🌍 国外媒体,tag=V2-TikTok,enabled=false
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/18-GlobalMedia.list,policy=🌍 国外媒体,tag=18-GlobalMedia,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/V2/Media-Extra.list,policy=🌍 国外媒体,tag=V2-Media-Extra,enabled=false
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Github.list,policy=🛫 TAGSS,tag=V2-Github,enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Twitter.list,policy=🛫 TAGSS,tag=V2-Twitter,enabled=true
+https://raw.githubusercontent.com/Repcz/Tool/X/Loon/Rules/Google.list,policy=🛫 TAGSS,tag=V2-Google,enabled=false
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/19-Global.list,policy=🛫 TAGSS,tag=19-Global,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/20-Bypass.list,policy=🎯 绕过代理,tag=20-Bypass,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/21-Direct.list,policy=DIRECT,tag=21-Direct,enabled=true
+https://raw.githubusercontent.com/REPLACE_GITHUB_OWNER/Loon-Rules/main/Rules/22-Bypass.list,policy=🎯 绕过代理,tag=22-Bypass,enabled=true
+https://raw.githubusercontent.com/Loon0x00/LoonLiteRules/main/direct/cn.list,policy=DIRECT,tag=V2-Loon-CN,enabled=false
