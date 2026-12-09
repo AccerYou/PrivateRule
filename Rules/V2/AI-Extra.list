@@ -1,0 +1,39 @@
+# Derived from SukkaW/Surge (AGPL-3.0). Source: https://ruleset.skk.moe/List/non_ip/ai.conf
+# Source code: https://github.com/SukkaW/Surge
+# Modified: domain-only, excluded shared domains, deduplicated, local additions. See Sources/Sukka/LICENSE.
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,openart.ai
+DOMAIN,claude.site
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN,cloud.zed.dev
+DOMAIN,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN,api.jetbrains.ai
+DOMAIN,jules.google.com
+DOMAIN,antigravity.google
+DOMAIN,server.codeium.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,antigravity-unleash.goog
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN,bridge.claudeusercontent.com
+DOMAIN,server.self-serve.windsurf.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
