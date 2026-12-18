@@ -3,7 +3,7 @@
     "id": "AI-Extra",
     "source_rules": 57,
     "output_rules": 36,
-    "skipped": 4,
+    "skipped": 3,
     "exact_duplicates_removed": 21,
     "possible_baseline_conflicts": {
       "DOMAIN,aida.googleapis.com": [
@@ -37,22 +37,22 @@
         "🛫 TAGSS"
       ]
     },
-    "source_sha256": "235c63db85c703a8d9ba0296d0cdd25a6d9cec536a28205d1e10d4f30d2fd8f9"
+    "source_sha256": "cecfa96f2a39520713944b1779abeb576168547297087bc589b8c36c3b120c89"
   },
   {
     "id": "GitLab",
     "source_rules": 1,
     "output_rules": 1,
-    "skipped": 1,
+    "skipped": 0,
     "exact_duplicates_removed": 0,
     "possible_baseline_conflicts": {},
-    "source_sha256": "0f5ba318d801cc34116861818a933f73013c22a5a47ae76aac6b10615ccaf129"
+    "source_sha256": "a56ce053dd4dec38958ad5f665a14837a1451e905a58950b25b9eb1348a41622"
   },
   {
     "id": "Media-Extra",
     "source_rules": 265,
     "output_rules": 170,
-    "skipped": 74,
+    "skipped": 73,
     "exact_duplicates_removed": 95,
     "possible_baseline_conflicts": {
       "DOMAIN-SUFFIX,tvb.com": [
@@ -240,10 +240,7 @@
       "DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com": [
         "🛫 TAGSS"
       ],
-      "DOMAIN-KEYWORD,uk-live": [
-        "🛫 TAGSS"
-      ],
-      "DOMAIN-KEYWORD,netflixdnstest": [
+      "DOMAIN-KEYWORD,apiproxy-device-prod-nlb-": [
         "🎬 Netflix"
       ],
       "DOMAIN-KEYWORD,dualstack.apiproxy-": [
@@ -252,11 +249,14 @@
       "DOMAIN-KEYWORD,dualstack.ichnaea-web-": [
         "🎬 Netflix"
       ],
-      "DOMAIN-KEYWORD,apiproxy-device-prod-nlb-": [
+      "DOMAIN-KEYWORD,netflixdnstest": [
         "🎬 Netflix"
+      ],
+      "DOMAIN-KEYWORD,uk-live": [
+        "🛫 TAGSS"
       ]
     },
-    "source_sha256": "5fb7f9113a36eb9ac5e3fe8f3588e0259edaebccce5e27e18db6172c27c891ac"
+    "source_sha256": "9d5c72f4a2a6530962fe092d5c978c8c0a94c6deef6cc48b922b986fc793e092"
   },
   {
     "id": "YouTube",
